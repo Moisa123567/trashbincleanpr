@@ -250,7 +250,6 @@ section.tight{padding-block:clamp(3rem,6vw,4.5rem)}
 h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .ba-grid{gap:clamp(.8rem,3vw,2.5rem)}
 @media (max-width:760px){.ba-grid{grid-template-columns:1fr 1fr}.lid{box-shadow:0 0 0 5px var(--paper-2),0 0 0 6px var(--line)}.lid .knob{width:34px;height:34px;margin:-17px 0 0 -17px;font-size:.8rem}.tag{font-size:.65rem;padding:.2rem .45rem}.tag.l{left:6%}.tag.r{right:6%}.ba figcaption{margin-top:.8rem}.ba figcaption b{font-size:.95rem}}
-.prod-title{margin:2.2rem 0 1rem}
 .piezas{display:grid;grid-template-columns:1fr minmax(0,300px);gap:clamp(1.2rem,3vw,2.5rem);align-items:start}
 .piezas-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
 .piezas-grid a{display:block;text-decoration:none}
@@ -300,7 +299,6 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .tapa em{display:inline-block;margin-right:.5rem;font-style:normal;font-size:.85rem;font-weight:700;background:#9BE070;color:#0B1F0F;padding:.15rem .65rem;border-radius:999px}
 .tapas-nota{margin-top:2.4rem;text-align:center;font-weight:500;color:#E7F1E2}
 @media (max-width:1180px){.pozo{--giro:-22deg;width:min(100%,250px)}.dentro strong{font-size:3.6rem}}
-@media (max-width:900px){.tapas{grid-template-columns:1fr;gap:7rem;margin-top:7rem}.pozo{--giro:-20deg;--abre:99deg;width:280px}}
 @media (prefers-reduced-motion:reduce){.cara,.tapa-btn,.dentro{transition:none!important}}
 .plan-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem}
 .plan-band .lead{margin-top:.8rem}
@@ -376,7 +374,7 @@ a.score{text-decoration:none}
 @media (max-width:760px){
  .hero .wrap{display:grid;justify-items:start;padding-block:2.4rem 6.5rem}
  .hero h1{order:1;font-size:clamp(2.2rem,10.4vw,2.7rem)}
- .hero-tapa{order:2;position:relative;right:auto;top:auto;transform:none;justify-self:center;width:min(66vw,270px);margin:5.6rem 0 0}
+ .hero-tapa{order:2;position:relative;right:auto;top:auto;transform:none;justify-self:center;width:min(58vw,232px);margin:7rem 0 0}
  .ht-giro{transform:rotateZ(18deg)}
  .hero .ctas{order:3;margin-top:2rem}.hero .lead{order:4;margin-top:1.8rem}.social{order:5}
 }
@@ -402,11 +400,11 @@ a.score{text-decoration:none}
  @keyframes sube{from{translate:0 0}to{translate:0 -12%}}
 }}
 /* piezas sin caja: el blanco de la foto se funde con el fondo */
-.prod-title{margin-top:3.4rem;font-size:1.7rem}
 .piezas-grid{gap:2rem 1.4rem}
 .piezas-grid a{position:relative;text-align:center}
 .piezas-grid a::before{content:"";position:absolute;z-index:-1;left:50%;top:0;width:min(88%,290px);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,#fff 0,#F7FAF4 70%);box-shadow:0 0 0 1px rgba(18,64,42,.07)}
-.services{isolation:isolate}
+.partes{isolation:isolate;background:var(--paper-2)}.partes h2{margin-bottom:2rem}
+.videos{background-color:var(--paper)}
 .piezas-grid img,.piezas-grid img[src*="gozne"]{width:min(88%,290px);margin-inline:auto;aspect-ratio:1;object-fit:contain;background:none;border:0;border-radius:0;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 @media (hover:hover){.piezas-grid a:hover img{transform:translateY(-8px)}}
 .gozne-vid video{box-shadow:0 26px 50px -16px rgba(12,46,30,.6)}
@@ -422,8 +420,25 @@ a.score{text-decoration:none}
 /* el formulario se monta sobre las reseñas */
 form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
 @media (min-width:861px){#resenas{padding-bottom:9rem}.quote{position:relative}.quote form{margin-top:calc(-1*clamp(4.5rem,9vw,7.5rem) - 4.5rem)}}
+/* aviso para tocar la tapa */
+.toca{margin-top:.8rem;padding:.6rem 1.1rem;min-height:44px;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;background:none;color:#fff;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
+.tapa.abierta .toca{visibility:hidden}
+@media (max-width:900px){.tapas{gap:1rem;margin-top:6.4rem}.pozo{width:min(100%,230px)}.dentro strong{font-size:2.9rem}.dentro .btn{margin-top:.5rem;padding:.75rem .85rem;font-size:.88rem;white-space:nowrap}.toca{padding-inline:.8rem;font-size:.88rem}}
+@media (max-width:700px){
+ .tapas{grid-template-columns:1fr;gap:4.4rem;margin-top:4.6rem;text-align:left}
+ .tapa{--p:min(43vw,172px);position:relative;display:grid;grid-template-columns:var(--p) 1fr;column-gap:1.3rem;grid-template-rows:1fr auto auto 1fr;align-items:center}
+ .pozo{--giro:-10deg;--abre:99deg;grid-row:1/5;width:var(--p);margin:0}
+ .tapa h3{grid-area:1/2;align-self:end;margin:0;font-size:1.3rem}
+ .tapa p{grid-area:2/2;margin-top:.25rem;font-size:.95rem;line-height:1.35}
+ .tapa em{display:table;margin:0 0 .3rem}
+ .toca{grid-area:3/2;justify-self:start;margin-top:.7rem;padding:.55rem .95rem;max-width:8.6rem;text-align:left;line-height:1.2}
+ .dentro{box-shadow:inset 0 0 0 7px #1B7A34,inset 0 0 0 9px #0C4A1D,inset 0 18px 28px 6px #000}
+ .dentro strong{font-size:3rem}
+ .dentro .btn{position:absolute;left:calc(100% + 1.55rem);bottom:.55rem;margin:0;padding:.8rem 1rem;font-size:.92rem}
+}
+@media (max-width:359px){.tapa h3{font-size:1.1rem}.dentro .btn{padding:.7rem .6rem;font-size:.8rem;gap:.3rem}}
 </style>
-<noscript><style>.tapa-btn{display:none}.dentro{visibility:visible}</style></noscript>
+<noscript><style>.tapa-btn,.toca{display:none}.dentro{visibility:visible}</style></noscript>
 </head>
 <body>
 
@@ -530,19 +545,6 @@ form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
         <li><img src="img/s_pintura.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Pintura de tapas y bases</b><span>Tu frente se ve como nuevo</span></div></li>
         <li><img src="img/s_instalacion.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Instalación de soterrados</b><span>Si tu casa no tiene, lo instalamos</span></div></li>
       </ul>
-      <h3 class="prod-title" id="productos">Piezas disponibles</h3>
-      <div class="piezas">
-        <ul class="piezas-grid">
-          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20tapas%20disponibles." target="_blank" rel="noopener"><img src="img/p_tapa.webp" alt="" width="640" height="640" loading="lazy"><b>Tapas</b><span>Cambiamos la tuya</span></a></li>
-          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2024%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner24.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 24 galones</b><span>Con sogas para sacarlo</span></a></li>
-          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2032%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner32.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 32 galones</b><span>Con sogas para sacarlo</span></a></li>
-          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/p_goznes.webp" alt="" width="640" height="640" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a></li>
-        </ul>
-        <figure class="gozne-vid">
-          <video controls playsinline preload="none" poster="img/poster_gozne.jpg" width="720" height="1280" aria-label="Video: Jesuel explica cómo arreglamos una tapa con el gozne roto"><source src="video/gozne.mp4" type="video/mp4"></video>
-          <figcaption><b>¿Luchas con la tapa cada vez que botas la basura?</b> Mira cómo cambiamos el gozne.</figcaption>
-        </figure>
-      </div>
     </div>
   </section>
 
@@ -566,6 +568,7 @@ form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
           </div>
           <h3>Visita única</h3>
           <p>Una limpieza cuando la necesites</p>
+          <button class="toca" type="button" tabindex="-1" aria-hidden="true">Toca para ver el precio</button>
         </li>
         <li class="tapa best">
           <div class="pozo">
@@ -580,6 +583,7 @@ form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
           </div>
           <h3>Plan mensual</h3>
           <p><em>Recomendado</em>Vamos todos los meses</p>
+          <button class="toca" type="button" tabindex="-1" aria-hidden="true">Toca para ver el precio</button>
         </li>
         <li class="tapa">
           <div class="pozo">
@@ -594,6 +598,7 @@ form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
           </div>
           <h3>Plan trimestral</h3>
           <p>Vamos cada tres meses</p>
+          <button class="toca" type="button" tabindex="-1" aria-hidden="true">Toca para ver el precio</button>
         </li>
       </ul>
       <p class="tapas-nota">Todos los precios incluyen hasta 3 soterrados. Cada soterrado extra, $20.</p>
@@ -618,6 +623,24 @@ form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
         <button type="button"><img src="img/t_tapas_pintadas.webp" alt="Dos tapas verdes recién pintadas, todavía brillantes" width="1200" height="1044" loading="lazy"></button>
       </div>
       <p class="more"><a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#fb"/></svg>Ver más trabajos en Facebook</a></p>
+    </div>
+  </section>
+
+  <section class="partes tight" id="productos">
+    <div class="wrap">
+      <h2>Piezas disponibles</h2>
+      <div class="piezas">
+        <ul class="piezas-grid">
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20tapas%20disponibles." target="_blank" rel="noopener"><img src="img/p_tapa.webp" alt="" width="640" height="640" loading="lazy"><b>Tapas</b><span>Cambiamos la tuya</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2024%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner24.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 24 galones</b><span>Con sogas para sacarlo</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2032%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner32.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 32 galones</b><span>Con sogas para sacarlo</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/p_goznes.webp" alt="" width="640" height="640" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a></li>
+        </ul>
+        <figure class="gozne-vid">
+          <video controls playsinline preload="none" poster="img/poster_gozne.jpg" width="720" height="1280" aria-label="Video: Jesuel explica cómo arreglamos una tapa con el gozne roto"><source src="video/gozne.mp4" type="video/mp4"></video>
+          <figcaption><b>¿Luchas con la tapa cada vez que botas la basura?</b> Mira cómo cambiamos el gozne.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -762,8 +785,11 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 3. WhatsApp button: hidden over the first screen and the numbers so it covers nothing
 (function(){
   const fab=document.querySelector('.fab'), nums=document.querySelector('.numbers'); if(!fab||!nums) return;
-  let t=false; const upd=()=>{ t=false; fab.classList.toggle('hide', nums.getBoundingClientRect().bottom>innerHeight-90); };
-  addEventListener('scroll',()=>{ if(!t){t=true;requestAnimationFrame(upd);} },{passive:true}); addEventListener('resize',upd); upd();
+  let t=false; const tapas=document.getElementById('tapas');
+  // en celular tambien se esconde sobre los planes, para no tapar "Quiero este plan"
+  const upd=()=>{ t=false; const y=innerHeight-90, r=tapas.getBoundingClientRect();
+    fab.classList.toggle('hide', nums.getBoundingClientRect().bottom>y || (innerWidth<=700 && r.top<innerHeight && r.bottom>y)); };
+  addEventListener('scroll',()=>{ if(!t){t=true;requestAnimationFrame(upd);} },{passive:true}); addEventListener('resize',upd); if('ResizeObserver' in window) new ResizeObserver(upd).observe(document.body); upd();
 })();
 // 4. work videos play muted when visible
 (function(){
@@ -777,9 +803,10 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const btns=[...document.querySelectorAll('.tapa-btn')];
   btns.forEach(b=>b.addEventListener('click',()=>{
     const open=b.getAttribute('aria-expanded')!=='true';
-    b.setAttribute('aria-expanded',open); b.classList.remove('asoma');
+    b.setAttribute('aria-expanded',open); b.classList.remove('asoma'); b.closest('.tapa').classList.toggle('abierta',open);
     b.setAttribute('aria-label',b.dataset.plan+(b.closest('.best')?', recomendado':'')+(open?': cerrar la tapa':': levantar la tapa'));
   }));
+  document.querySelectorAll('.toca').forEach(t=>t.addEventListener('click',()=>t.closest('.tapa').querySelector('.tapa-btn').click()));
   // la recomendada se asoma una vez para que se note que abre
   if(RM||!('IntersectionObserver' in window)) return;
   const b=document.querySelector('.best .tapa-btn');
