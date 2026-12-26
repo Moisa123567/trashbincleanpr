@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Trash Bin Clean PR","description":"Limpieza, desinfección, mantenimiento e instalación de zafacones soterrados en Puerto Rico.","telephone":"+1-939-233-0118","areaServed":["Toa Baja","Toa Alta","Humacao","Caguas","Gurabo","Guaynabo","Trujillo Alto","San Juan","Las Piedras","Juncos","San Lorenzo","Ponce","Bayamón","Canóvanas","Dorado"],"address":{"@type":"PostalAddress","addressLocality":"Gurabo","addressRegion":"PR","postalCode":"00778","addressCountry":"US"},"sameAs":["https://www.facebook.com/profile.php?id=61576976540807"]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Trash Bin Clean PR","description":"Limpieza, desinfección, mantenimiento e instalación de zafacones soterrados en Puerto Rico.","telephone":"+1-939-233-0118","areaServed":["Toa Baja","Toa Alta","Humacao","Caguas","Gurabo","Guaynabo","Trujillo Alto","San Juan","Las Piedras","Juncos","San Lorenzo","Ponce","Bayamón","Canóvanas","Dorado"],"address":{"@type":"PostalAddress","addressLocality":"Gurabo","addressRegion":"PR","postalCode":"00778","addressCountry":"US"},"sameAs":["https://www.facebook.com/profile.php?id=61576976540807","https://www.tiktok.com/@trashbincleanpr"]}
 </script>
 <style>
 :root{
@@ -264,6 +264,7 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .gozne-vid b{color:var(--ink)}
 @media (max-width:760px){.piezas{grid-template-columns:1fr}.piezas-grid{gap:.9rem}.piezas-grid img{aspect-ratio:1}.gozne-vid{width:min(100%,280px);margin-inline:auto}}
 .social{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:2rem}.social .stars{margin-top:0}
+.redes{display:flex;flex-wrap:wrap;gap:.7rem}
 .btn-fb{padding:.75rem 1.2rem;font-size:.98rem}
 .hero-pausa{position:absolute;right:1rem;bottom:1rem;z-index:3;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);background:rgba(10,38,24,.7);color:#fff;display:grid;place-items:center;cursor:pointer}
 .hero-pausa svg{width:18px;height:18px}.hero-pausa .i-play,.hero-pausa.parado .i-pausa{display:none}.hero-pausa.parado .i-play{display:block}
@@ -367,6 +368,7 @@ a.score{text-decoration:none}
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></symbol>
   <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7"/></symbol>
   <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.4v13.4a2.8 2.8 0 1 1-2.8-2.8c.3 0 .5 0 .8.1V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a7.600 7.600 0 0 0 4.400 1.400V6.600a4.400 4.400 0 0 1-4.400-4.600Z"/></symbol>
 </svg>
 
 <header class="top">
@@ -397,7 +399,10 @@ a.score{text-decoration:none}
       </div>
       <div class="social">
         <a class="stars" href="https://share.google/wkcZu7324qaIQa8m7" target="_blank" rel="noopener"><b aria-hidden="true">★★★★★</b> 5.0 en Google con más de 35 reseñas</a>
-        <a class="btn btn-ghost btn-fb" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#fb"/></svg>Síguenos en Facebook</a>
+        <div class="redes">
+          <a class="btn btn-ghost btn-fb" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener" aria-label="Síguenos en Facebook"><svg aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
+          <a class="btn btn-ghost btn-fb" href="https://www.tiktok.com/@trashbincleanpr" target="_blank" rel="noopener" aria-label="Síguenos en TikTok"><svg aria-hidden="true"><use href="#tt"/></svg>TikTok</a>
+        </div>
       </div>
     </div>
     <button class="hero-pausa" type="button" aria-label="Pausar el video de fondo"><svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4v16l13-8z"/></svg></button>
@@ -551,7 +556,7 @@ a.score{text-decoration:none}
     <img src="data:," alt="">
   </dialog>
 
-  <section id="resenas" class="tight" style="padding-top:0">
+  <section id="resenas" class="tight">
     <div class="wrap">
       <div class="rev-top">
         <h2>Lo que dicen nuestros clientes</h2>
@@ -624,7 +629,7 @@ a.score{text-decoration:none}
     <div class="foot">
       <div><img src="img/logo_v_white.png" alt="Trash Bin Clean PR" width="180" height="180" loading="lazy"></div>
       <div><h3>Contacto</h3><ul><li><a href="https://wa.me/19392330118" target="_blank" rel="noopener">WhatsApp: (939) 233-0118</a></li><li>Gurabo, Puerto Rico</li></ul></div>
-      <div><h3>Síguenos</h3><ul><li><a href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h3>Síguenos</h3><ul><li><a href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@trashbincleanpr" target="_blank" rel="noopener">TikTok</a></li></ul></div>
       <div><h3>Servicios</h3><ul><li><a href="#servicios">Limpieza y desinfección</a></li><li><a href="#plan">Planes de limpieza</a></li><li><a href="#productos">Tapas, goznes y liners</a></li><li><a href="#servicios">Instalación</a></li></ul></div>
     </div>
     <p class="credit">© 2026 Trash Bin Clean PR · <a href="privacidad.html">Política de privacidad</a> · Página hecha por Excelente HN.</p>
