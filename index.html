@@ -8,14 +8,15 @@
 <meta name="theme-color" content="#12402A">
 <meta property="og:title" content="Trash Bin Clean PR">
 <meta property="og:description" content="Déjanos el trabajo insalubre a nosotros. Tú dedícale el tiempo a tu familia.">
-<meta property="og:image" content="img/hero_poster.jpg">
+<meta property="og:image" content="https://moisa123567.github.io/trashbincleanpr/img/hero_poster.jpg">
+<meta property="og:url" content="https://moisa123567.github.io/trashbincleanpr/">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Trash Bin Clean PR","description":"Limpieza, desinfección, mantenimiento e instalación de zafacones soterrados en Puerto Rico.","telephone":"+1-939-233-0118","areaServed":["Toa Baja","Toa Alta","Humacao","Caguas","Gurabo","Guaynabo","Trujillo Alto","San Juan","Las Piedras","Juncos","San Lorenzo","Ponce","Bayamón","Canóvanas","Dorado"],"address":{"@type":"PostalAddress","addressLocality":"Gurabo","addressRegion":"PR","postalCode":"00778","addressCountry":"US"},"sameAs":["https://www.facebook.com/profile.php?id=61576976540807","https://www.instagram.com/trashbincleanpr","https://www.tiktok.com/@trashbincleanpr"]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Trash Bin Clean PR","description":"Limpieza, desinfección, mantenimiento e instalación de zafacones soterrados en Puerto Rico.","telephone":"+1-939-233-0118","areaServed":["Toa Baja","Toa Alta","Humacao","Caguas","Gurabo","Guaynabo","Trujillo Alto","San Juan","Las Piedras","Juncos","San Lorenzo","Ponce","Bayamón","Canóvanas","Dorado"],"address":{"@type":"PostalAddress","addressLocality":"Gurabo","addressRegion":"PR","postalCode":"00778","addressCountry":"US"},"sameAs":["https://www.facebook.com/profile.php?id=61576976540807"]}
 </script>
 <style>
 :root{
@@ -62,7 +63,7 @@ section{padding-block:clamp(4.5rem, 9vw, 7.5rem)}
 .hero{position:relative; color:#fff; padding:0; overflow:hidden; background:var(--forest-2)}
 .hero video,.hero .poster{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
 .hero::after{content:""; position:absolute; inset:0; background:linear-gradient(100deg, rgba(10,38,24,.94) 0%, rgba(10,38,24,.78) 48%, rgba(10,38,24,.35) 100%)}
-.hero .wrap{position:relative; z-index:2; min-height:min(88vh, 760px); display:flex; flex-direction:column; justify-content:center; padding-block:5rem 4rem}
+.hero .wrap{position:relative; z-index:2; min-height:min(88vh, 760px); display:flex; flex-direction:column; justify-content:center; padding-block:3.5rem 3.5rem}
 .hero h1{font-size:clamp(2.6rem, 7.2vw, 5.6rem); max-width:13ch}
 .hero h1 span{display:block; font-weight:500; color:#CFE9C2; margin-top:.35em; font-size:.62em; letter-spacing:-.015em; line-height:1.08; max-width:20ch}
 .hero .lead{color:#DCE8D6; margin-top:1.6rem; max-width:46ch}
@@ -219,7 +220,7 @@ footer{background:#0A2318; color:#C9D9C2; padding-block:3.5rem 6rem; font-size:.
 .foot{display:grid; grid-template-columns:1.2fr 1fr 1fr 1fr; gap:2rem}
 @media (max-width:820px){.foot{grid-template-columns:1fr 1fr}}
 footer img{width:180px; height:auto}
-footer h4{color:#fff; margin:0 0 .8rem; font-size:1rem}
+footer h3{letter-spacing:0;line-height:1.5;color:#fff; margin:0 0 .8rem; font-size:1rem}
 footer ul{list-style:none; margin:0; padding:0; display:grid; gap:.45rem}
 footer a{text-decoration:none}
 footer a:hover{color:#fff; text-decoration:underline}
@@ -249,27 +250,67 @@ h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .svc-grid b{display:block;font-size:1.05rem}
 .svc-grid span{display:block;color:var(--muted);font-size:.92rem;margin-top:.15rem}
 .prod-title{margin:2.2rem 0 1rem}
-.prod-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:620px}
-.prod-mini{text-decoration:none;text-align:center}
-.prod-mini img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 1px var(--line)}
-.prod-mini b{display:block;margin-top:.5rem}
-.prod-mini span{display:block;color:var(--muted);font-size:.85rem}
+.piezas{display:grid;grid-template-columns:1fr minmax(0,300px);gap:clamp(1.2rem,3vw,2.5rem);align-items:start}
+.piezas-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.piezas-grid a{display:block;text-decoration:none}
+.piezas-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm)}
+.piezas-grid img[src*="gozne"]{object-fit:cover;object-position:top}
+.piezas-grid b{display:block;margin-top:.6rem}
+.piezas-grid a:hover b{text-decoration:underline;text-underline-offset:4px}
+.piezas-grid span{display:block;color:var(--muted);font-size:.92rem}
+.gozne-vid{margin:0}
+.gozne-vid video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r-lg);background:#000}
+.gozne-vid figcaption{margin-top:.8rem;color:var(--muted)}
+.gozne-vid b{color:var(--ink)}
+@media (max-width:760px){.piezas{grid-template-columns:1fr}.piezas-grid{gap:.9rem}.piezas-grid img{aspect-ratio:1}.gozne-vid{width:min(100%,280px);margin-inline:auto}}
+.social{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.6rem;margin-top:2rem}.social .stars{margin-top:0}
+.btn-fb{padding:.75rem 1.2rem;font-size:.98rem}
+.hero-pausa{position:absolute;right:1rem;bottom:1rem;z-index:3;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);background:rgba(10,38,24,.7);color:#fff;display:grid;place-items:center;cursor:pointer}
+.hero-pausa svg{width:18px;height:18px}.hero-pausa .i-play,.hero-pausa.parado .i-pausa{display:none}.hero-pausa.parado .i-play{display:block}
+@media (prefers-reduced-motion:reduce){.hero-pausa{display:none}}
+
+/* planes: tapas que se levantan */
+.signs{overflow:clip}
 .plan-head{max-width:640px}.plan-head .lead{margin-top:.8rem}
-.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.8rem 0 1.6rem}
-.price{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:var(--r-sm);padding:1.3rem 1.2rem}
-.price b{display:block;font-size:1.05rem}
-.price strong{display:block;font-size:clamp(2.2rem,5vw,3rem);letter-spacing:-.03em;line-height:1.05;margin-top:.5rem;color:#fff}
-.price span{display:block;color:#CFE0C7;font-size:.92rem;margin-top:.2rem}
-.price.best{background:#fff;color:var(--ink);border-color:#fff}
-.price.best strong{color:var(--lime-ink)}.price.best span{color:var(--muted)}
-.price em{position:absolute;top:-.7rem;left:1rem;font-style:normal;font-size:.78rem;font-weight:600;background:var(--lime);color:#0B1F0F;padding:.2rem .6rem;border-radius:999px}
-@media (max-width:640px){.prices{grid-template-columns:1fr}.price{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:1rem}.price strong{grid-column:2;grid-row:1/3;margin:0}.price span{grid-column:1}}
+.tapas{list-style:none;margin:8.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center}
+.pozo{--giro:-42deg;position:relative;width:min(100%,310px);aspect-ratio:1;margin-inline:auto;perspective:2000px}
+/* aro de cemento y hueco */
+.pozo::before{content:"";position:absolute;inset:-3%;border-radius:50%;background:#B9BDB2;box-shadow:inset 0 0 0 3px #9BA095,0 18px 30px rgba(0,0,0,.35)}
+.dentro{position:absolute;inset:3%;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;color:#fff;background:#0A1510;box-shadow:inset 0 0 0 10px #1B7A34,inset 0 0 0 12px #0C4A1D,inset 0 26px 40px 8px #000;visibility:hidden;transition:visibility 0s .6s}
+.dentro strong{font-size:4.4rem;font-weight:800;line-height:.95;letter-spacing:-.04em}
+.dentro span{color:#D5E5CD}
+.dentro .btn{margin-top:.8rem;padding:.95rem 1.25rem;font-size:1rem}
+.tapa-btn{position:absolute;inset:0;padding:0;border:0;background:none;cursor:pointer;border-radius:50%;transform-style:preserve-3d;transform:rotateZ(var(--giro));-webkit-tap-highlight-color:transparent}
+.tapa-btn:focus-visible{outline:4px solid #fff;outline-offset:5px;border-radius:50%}
+.cara{position:absolute;inset:0;transform-origin:50% -8%;transition:transform .75s cubic-bezier(.3,.9,.3,1);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cara::before{content:"";position:absolute;inset:2%;border-radius:50%;background:#0E7A2B}
+.dorso::before{background:#0A5A20}
+.cara img{position:absolute;left:0;bottom:0;width:100%;height:auto;max-width:none}
+.dorso{transform:rotateX(0deg) rotateY(180deg)}
+.dorso img{filter:brightness(.72) saturate(.85)}
+.tapa-btn[aria-expanded=true] .cara{transform:rotateX(var(--abre,101deg))}
+.tapa-btn[aria-expanded=true] .dorso{transform:rotateX(var(--abre,101deg)) rotateY(180deg)}
+.tapa-btn[aria-expanded=true]~.dentro{visibility:visible;transition-delay:0s}
+@media (hover:hover){.tapa-btn[aria-expanded=false]:hover .cara:not(.dorso){transform:rotateX(14deg)}}
+.tapa-btn.asoma .cara:not(.dorso){transform:rotateX(20deg)}
+.tapa h3{margin-top:1.6rem;font-size:1.45rem}
+.tapa p{margin-top:.35rem;color:#CFE0C7}
+.tapa em{display:inline-block;margin-right:.5rem;font-style:normal;font-size:.85rem;font-weight:700;background:#9BE070;color:#0B1F0F;padding:.15rem .65rem;border-radius:999px}
+.tapas-nota{margin-top:2.4rem;text-align:center;font-weight:500;color:#E7F1E2}
+@media (max-width:1180px){.pozo{--giro:-22deg;width:min(100%,250px)}.dentro strong{font-size:3.6rem}}
+@media (max-width:900px){.tapas{grid-template-columns:1fr;gap:7rem;margin-top:7rem}.pozo{--giro:-20deg;--abre:99deg;width:280px}}
+@media (prefers-reduced-motion:reduce){.cara,.tapa-btn,.dentro{transition:none!important}}
 .plan-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem}
 .plan-band .lead{margin-top:.8rem}
 .videos .reels{margin-bottom:1rem}
 @media (max-width:820px){.videos .reels{grid-template-columns:repeat(3,46%)}}
 .gallery{columns:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem}
+.gallery{grid-auto-flow:dense}
 .gallery button{margin:0;aspect-ratio:1}
+.gallery .big{grid-column:span 2;grid-row:span 2}
+.gallery .wide{grid-column:span 2;aspect-ratio:auto}
+.gallery button{position:relative}
+.gallery .big img,.gallery .wide img{position:absolute;inset:0}
 .gallery img{width:100%;height:100%;object-fit:cover}
 @media (max-width:720px){.gallery{grid-template-columns:repeat(3,1fr);gap:.4rem}}
 .more{margin-top:1.2rem}
@@ -318,12 +359,14 @@ a.score{text-decoration:none}
 .fab.hide{transform:translateY(120%);opacity:0;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.fab{transition:none}}
 </style>
+<noscript><style>.tapa-btn{display:none}.dentro{visibility:visible}</style></noscript>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></symbol>
   <symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></symbol>
 </svg>
 
 <header class="top">
@@ -352,8 +395,12 @@ a.score{text-decoration:none}
         <a class="btn btn-wa" href="#cotizar"><svg aria-hidden="true"><use href="#wa"/></svg>Pide tu cotización gratis</a>
         <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
       </div>
-      <a class="stars" href="https://share.google/wkcZu7324qaIQa8m7" target="_blank" rel="noopener"><b aria-hidden="true">★★★★★</b> 5.0 en Google con más de 35 reseñas</a>
+      <div class="social">
+        <a class="stars" href="https://share.google/wkcZu7324qaIQa8m7" target="_blank" rel="noopener"><b aria-hidden="true">★★★★★</b> 5.0 en Google con más de 35 reseñas</a>
+        <a class="btn btn-ghost btn-fb" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#fb"/></svg>Síguenos en Facebook</a>
+      </div>
     </div>
+    <button class="hero-pausa" type="button" aria-label="Pausar el video de fondo"><svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4v16l13-8z"/></svg></button>
   </section>
 
   <section class="numbers" aria-label="Trash Bin Clean PR en números">
@@ -409,10 +456,17 @@ a.score{text-decoration:none}
         <li><b>Instalación de soterrados</b><span>Si tu casa no tiene, lo instalamos</span></li>
       </ul>
       <h3 class="prod-title" id="productos">Piezas disponibles</h3>
-      <div class="prod-row">
-        <a class="prod-mini" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20tapas%20disponibles." target="_blank" rel="noopener"><img src="img/g_tapas4.webp" alt="" loading="lazy"><b>Tapas</b></a>
-        <a class="prod-mini" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/gozne_nuevo.webp" alt="" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a>
-        <a class="prod-mini" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20disponibles." target="_blank" rel="noopener"><img src="img/liner_nuevo.webp" alt="" loading="lazy"><b>Liners</b><span>24 y 32 galones</span></a>
+      <div class="piezas">
+        <ul class="piezas-grid">
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20tapas%20disponibles." target="_blank" rel="noopener"><img src="img/p_tapa.webp" alt="" width="640" height="640" loading="lazy"><b>Tapas</b><span>Cambiamos la tuya</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2024%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner24.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 24 galones</b><span>Con sogas para sacarlo</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2032%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner32.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 32 galones</b><span>Con sogas para sacarlo</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/gozne_nuevo.webp" alt="" width="640" height="640" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a></li>
+        </ul>
+        <figure class="gozne-vid">
+          <video controls playsinline preload="none" poster="img/poster_gozne.jpg" width="720" height="1280" aria-label="Video: Jesuel explica cómo arreglamos una tapa con el gozne roto"><source src="video/gozne.mp4" type="video/mp4"></video>
+          <figcaption><b>¿Luchas con la tapa cada vez que botas la basura?</b> Mira cómo cambiamos el gozne.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -421,14 +475,53 @@ a.score{text-decoration:none}
     <div class="wrap">
       <div class="plan-head">
         <h2>Planes de limpieza</h2>
-        <p class="lead">Todos los precios incluyen hasta 3 soterrados. Cada soterrado extra, $20.</p>
+        <p class="lead">Levanta una tapa para ver el plan.</p>
       </div>
-      <div class="prices">
-        <div class="price"><b>Visita única</b><strong>$70</strong><span>Una limpieza cuando la necesites</span></div>
-        <div class="price best"><em>Recomendado</em><b>Plan mensual</b><strong>$50</strong><span>por visita</span></div>
-        <div class="price"><b>Plan trimestral</b><strong>$60</strong><span>por visita</span></div>
-      </div>
-      <a class="btn btn-wa" href="https://wa.me/19392330118?text=Hola%2C%20me%20interesa%20un%20plan%20de%20limpieza%20de%20soterrados." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quiero un plan</a>
+      <ul class="tapas" id="tapas">
+        <li class="tapa">
+          <div class="pozo">
+            <button class="tapa-btn" type="button" aria-expanded="false" aria-controls="plan-unica" aria-label="Visita única: levantar la tapa" data-plan="Visita única">
+              <span class="cara"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+              <span class="cara dorso"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+            </button>
+            <div class="dentro" id="plan-unica">
+              <strong>$70</strong><span>una visita</span>
+              <a class="btn btn-wa" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20la%20Visita%20%C3%BAnica%20%28%2470%29." target="_blank" rel="noopener" aria-label="Quiero este plan: Visita única">Quiero este plan</a>
+            </div>
+          </div>
+          <h3>Visita única</h3>
+          <p>Una limpieza cuando la necesites</p>
+        </li>
+        <li class="tapa best">
+          <div class="pozo">
+            <button class="tapa-btn" type="button" aria-expanded="false" aria-controls="plan-mensual" aria-label="Plan mensual, recomendado: levantar la tapa" data-plan="Plan mensual">
+              <span class="cara"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+              <span class="cara dorso"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+            </button>
+            <div class="dentro" id="plan-mensual">
+              <strong>$50</strong><span>por visita</span>
+              <a class="btn btn-wa" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20el%20Plan%20mensual%20%28%2450%20por%20visita%29." target="_blank" rel="noopener" aria-label="Quiero este plan: Plan mensual">Quiero este plan</a>
+            </div>
+          </div>
+          <h3>Plan mensual</h3>
+          <p><em>Recomendado</em>Vamos todos los meses</p>
+        </li>
+        <li class="tapa">
+          <div class="pozo">
+            <button class="tapa-btn" type="button" aria-expanded="false" aria-controls="plan-trimestral" aria-label="Plan trimestral: levantar la tapa" data-plan="Plan trimestral">
+              <span class="cara"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+              <span class="cara dorso"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+            </button>
+            <div class="dentro" id="plan-trimestral">
+              <strong>$60</strong><span>por visita</span>
+              <a class="btn btn-wa" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20el%20Plan%20trimestral%20%28%2460%20por%20visita%29." target="_blank" rel="noopener" aria-label="Quiero este plan: Plan trimestral">Quiero este plan</a>
+            </div>
+          </div>
+          <h3>Plan trimestral</h3>
+          <p>Vamos cada tres meses</p>
+        </li>
+      </ul>
+      <p class="tapas-nota">Todos los precios incluyen hasta 3 soterrados. Cada soterrado extra, $20.</p>
     </div>
   </section>
 
@@ -441,14 +534,15 @@ a.score{text-decoration:none}
         <figure><video class="auto" controls muted loop playsinline preload="none" poster="img/poster_trabajo3.jpg"><source src="video/trabajo3.mp4" type="video/mp4"></video></figure>
       </div>
       <div class="gallery" id="gallery">
-        <button type="button"><img src="img/g_fila2.webp" alt="Fila de cinco soterrados con tapas verdes junto a una verja" loading="lazy"></button>
-        <button type="button"><img src="img/g_naranja.webp" alt="Tapas pintadas de color terracota sobre la grama" loading="lazy"></button>
-        <button type="button"><img src="img/g_jardin.webp" alt="Tres soterrados con tapas verdes en un jardín con piedras" loading="lazy"></button>
-        <button type="button"><img src="img/g_limpio1.webp" alt="Interior de soterrado limpio y brillante" loading="lazy"></button>
-        <button type="button"><img src="img/g_tapas1.webp" alt="Dos tapas verdes recién pintadas en la grama" loading="lazy"></button>
-        <button type="button"><img src="img/g_fila1.webp" alt="Fila de soterrados con tapas verdes sobre piedra" loading="lazy"></button>
+        <button type="button" class="big"><img src="img/t_tapas_nuevas.webp" alt="Dos tapas verdes nuevas instaladas en un jardín, con las tapas viejas al lado" width="900" height="1200" loading="lazy"></button>
+        <button type="button" class="wide"><img src="img/t_cambio_gozne.webp" alt="Técnico agachado en la grama cortando el gozne dañado de un soterrado" width="1200" height="900" loading="lazy"></button>
+        <button type="button"><img src="img/t_tapas_viejas.webp" alt="Soterrado abierto con tapas viejas y descoloridas antes del cambio" width="900" height="1200" loading="lazy"></button>
+        <button type="button"><img src="img/t_acera.webp" alt="Dos tapas verdes nuevas en la grama junto a la acera" width="900" height="1200" loading="lazy"></button>
+        <button type="button"><img src="img/t_tres_abiertos.webp" alt="Tres soterrados abiertos y limpios sobre un camino de piedra" width="675" height="1200" loading="lazy"></button>
+        <button type="button" class="wide"><img src="img/t_blanca_verde.webp" alt="Dos soterrados frente a la calle, uno con tapa blanca y otro con tapa verde" width="1200" height="675" loading="lazy"></button>
+        <button type="button"><img src="img/t_tapas_pintadas.webp" alt="Dos tapas verdes recién pintadas, todavía brillantes" width="1200" height="1044" loading="lazy"></button>
       </div>
-      <p class="more"><a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener">Ver más trabajos en Facebook</a></p>
+      <p class="more"><a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#fb"/></svg>Ver más trabajos en Facebook</a></p>
     </div>
   </section>
 
@@ -481,7 +575,7 @@ a.score{text-decoration:none}
         <h2>Pide tu cotización gratis</h2>
         <p class="lead">Llena estos datos y se abre WhatsApp con tu mensaje listo. Solo tienes que darle enviar.</p>
         <div class="owner"><img src="img/equipo.webp" alt="Jesuel Díaz frente a la guagua de Trash Bin Clean PR" loading="lazy" width="72" height="72"><p><b>Te atiende Jesuel Díaz</b>Dueño de Trash Bin Clean PR</p></div>
-        <div class="pay" aria-label="Formas de pago"><span>ATH Móvil</span><span>PayPal</span><span>Tarjeta</span><span>Efectivo</span><span>Cheque</span></div>
+        <div class="pay" aria-label="Formas de pago"><span>ATH Móvil</span><span>PayPal</span><span>Efectivo</span><span>Cheque</span></div>
         <p class="alt">¿Prefieres escribir directo? <a href="https://wa.me/19392330118" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
       </div>
       <form id="qform" novalidate>
@@ -529,15 +623,15 @@ a.score{text-decoration:none}
   <div class="wrap">
     <div class="foot">
       <div><img src="img/logo_v_white.png" alt="Trash Bin Clean PR" width="180" height="180" loading="lazy"></div>
-      <div><h4>Contacto</h4><ul><li><a href="https://wa.me/19392330118" target="_blank" rel="noopener">WhatsApp: (939) 233-0118</a></li><li>Gurabo, Puerto Rico</li></ul></div>
-      <div><h4>Síguenos</h4><ul><li><a href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/trashbincleanpr" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@trashbincleanpr" target="_blank" rel="noopener">TikTok</a></li></ul></div>
-      <div><h4>Servicios</h4><ul><li><a href="#servicios">Limpieza y desinfección</a></li><li><a href="#plan">Planes de limpieza</a></li><li><a href="#productos">Tapas, goznes y liners</a></li><li><a href="#servicios">Instalación</a></li></ul></div>
+      <div><h3>Contacto</h3><ul><li><a href="https://wa.me/19392330118" target="_blank" rel="noopener">WhatsApp: (939) 233-0118</a></li><li>Gurabo, Puerto Rico</li></ul></div>
+      <div><h3>Síguenos</h3><ul><li><a href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h3>Servicios</h3><ul><li><a href="#servicios">Limpieza y desinfección</a></li><li><a href="#plan">Planes de limpieza</a></li><li><a href="#productos">Tapas, goznes y liners</a></li><li><a href="#servicios">Instalación</a></li></ul></div>
     </div>
     <p class="credit">© 2026 Trash Bin Clean PR · <a href="privacidad.html">Política de privacidad</a> · Página hecha por Excelente HN.</p>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<aside aria-label="WhatsApp"><a class="fab" href="https://wa.me/19392330118?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a></aside>
 
 <script>
 // before/after sliders
@@ -553,9 +647,10 @@ document.getElementById('gallery').addEventListener('click',e=>{
 });
 lb.addEventListener('click',e=>{ if(e.target!==lbImg) lb.close(); });
 // pause hero video when off screen
-const hv=document.querySelector('.hero video');
+const hv=document.querySelector('.hero video'), hp=document.querySelector('.hero-pausa'); let hOff=false;
+hp.addEventListener('click',()=>{ hOff=!hOff; hOff?hv.pause():hv.play().catch(()=>{}); hp.classList.toggle('parado',hOff); hp.setAttribute('aria-label',hOff?'Reproducir el video de fondo':'Pausar el video de fondo'); });
 if(hv && 'IntersectionObserver' in window){
-  new IntersectionObserver(([en])=>{ en.isIntersecting ? hv.play().catch(()=>{}) : hv.pause(); }).observe(hv);
+  new IntersectionObserver(([en])=>{ en.isIntersecting&&!hOff ? hv.play().catch(()=>{}) : hv.pause(); }).observe(hv);
 }
 
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -590,6 +685,22 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(RM||save||!('IntersectionObserver' in window)) return;
   const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting){ if(v.preload==='none') v.preload='auto'; v.play().catch(()=>{}); } else v.pause(); }),{threshold:.6});
   vids.forEach(v=>io.observe(v));
+})();
+// tapas de los planes
+(function(){
+  const btns=[...document.querySelectorAll('.tapa-btn')];
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    const open=b.getAttribute('aria-expanded')!=='true';
+    b.setAttribute('aria-expanded',open); b.classList.remove('asoma');
+    b.setAttribute('aria-label',b.dataset.plan+(b.closest('.best')?', recomendado':'')+(open?': cerrar la tapa':': levantar la tapa'));
+  }));
+  // la recomendada se asoma una vez para que se note que abre
+  if(RM||!('IntersectionObserver' in window)) return;
+  const b=document.querySelector('.best .tapa-btn');
+  const io=new IntersectionObserver(([e])=>{ if(!e.isIntersecting) return; io.disconnect();
+    if(b.getAttribute('aria-expanded')==='true') return;
+    setTimeout(()=>b.classList.add('asoma'),350); setTimeout(()=>b.classList.remove('asoma'),1200); },{threshold:.7});
+  io.observe(b);
 })();
 // 5. price calculator
 const qtyEl=document.getElementById('qty'); let qty=1;
