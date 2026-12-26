@@ -245,10 +245,6 @@ section.tight{padding-block:clamp(3rem,6vw,4.5rem)}
 h2{font-size:clamp(1.8rem,4vw,2.8rem)}
 .ba-grid{gap:clamp(.8rem,3vw,2.5rem)}
 @media (max-width:760px){.ba-grid{grid-template-columns:1fr 1fr}.lid{box-shadow:0 0 0 5px var(--paper-2),0 0 0 6px var(--line)}.lid .knob{width:34px;height:34px;margin:-17px 0 0 -17px;font-size:.8rem}.tag{font-size:.65rem;padding:.2rem .45rem}.tag.l{left:6%}.tag.r{right:6%}.ba figcaption{margin-top:.8rem}.ba figcaption b{font-size:.95rem}}
-.svc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
-.svc-grid li{padding:1rem 1.1rem;border-radius:var(--r-sm);background:var(--paper);border:1px solid var(--line)}
-.svc-grid b{display:block;font-size:1.05rem}
-.svc-grid span{display:block;color:var(--muted);font-size:.92rem;margin-top:.15rem}
 .prod-title{margin:2.2rem 0 1rem}
 .piezas{display:grid;grid-template-columns:1fr minmax(0,300px);gap:clamp(1.2rem,3vw,2.5rem);align-items:start}
 .piezas-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
@@ -332,7 +328,6 @@ a.score{text-decoration:none}
  .numbers li{border-top:0;border-left:1px solid rgba(255,255,255,.14);padding:1.3rem .6rem}
  .numbers li:first-child{border-left:0;padding-left:0}
  .numbers strong{font-size:2rem}.numbers span{font-size:.82rem;line-height:1.3}
- .svc-grid{grid-template-columns:1fr 1fr}.svc-grid li{padding:.8rem}.svc-grid b{font-size:.95rem}.svc-grid span{font-size:.82rem}
  .hero .wrap{min-height:auto;padding-block:3.5rem 3rem}
 }
 
@@ -359,6 +354,69 @@ a.score{text-decoration:none}
 .fab{transition:transform .3s ease,opacity .3s ease}
 .fab.hide{transform:translateY(120%);opacity:0;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.fab{transition:none}}
+
+/* --- profundidad --- */
+.hero{overflow:clip}
+.hero .wrap{padding-bottom:8.5rem}
+.hero-tapa{--ang:0deg;--luz:0;position:absolute;right:1%;top:calc(50% + 10px);width:min(37vw,430px);aspect-ratio:1;transform:translateY(-50%);perspective:2000px;pointer-events:none}
+.hero-tapa::before{content:"";position:absolute;inset:-3%;border-radius:50%;background:#B9BDB2;box-shadow:inset 0 0 0 4px #9BA095,0 30px 60px rgba(0,0,0,.55)}
+.ht-fondo{position:absolute;inset:3%;border-radius:50%;overflow:hidden;background:#0A1510}
+.ht-fondo img{width:100%;height:100%;object-fit:cover;transform:scale(calc(1.25 - .25*var(--luz)))}
+.ht-fondo::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 11px #1B7A34,inset 0 0 0 13px #0C4A1D,inset 0 26px 46px 14px rgba(0,0,0,.75);background:rgba(4,14,8,calc(.85 - .85*var(--luz)))}
+.ht-giro{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateZ(28deg)}
+.ht-giro .cara{transition:none;transform:rotateX(var(--ang))}
+.ht-giro .dorso{transform:rotateX(var(--ang)) rotateY(180deg)}
+.hero-pausa{bottom:5.6rem}
+@media (max-width:1000px) and (min-width:761px){.hero .wrap>*:not(.hero-tapa){max-width:56%}.hero h1{font-size:clamp(2.6rem,6vw,4rem)}}
+@media (max-width:760px){
+ .hero .wrap{display:grid;justify-items:start;padding-block:2.4rem 6.5rem}
+ .hero h1{order:1;font-size:clamp(2.2rem,10.4vw,2.7rem)}
+ .hero-tapa{order:2;position:relative;right:auto;top:auto;transform:none;justify-self:center;width:min(66vw,270px);margin:5.6rem 0 0}
+ .ht-giro{transform:rotateZ(18deg)}
+ .hero .ctas{order:3;margin-top:2rem}.hero .lead{order:4;margin-top:1.8rem}.social{order:5}
+}
+/* numeros: tarjeta montada entre portada y trabajos */
+.numbers{position:relative;z-index:3;background:none;margin-top:-4.4rem}
+.numbers ul{background:var(--forest);border-radius:var(--r-lg);box-shadow:0 24px 50px -12px rgba(8,34,20,.5);background-image:radial-gradient(circle at 100% 0,transparent 0 88px,rgba(255,255,255,.06) 89px 92px,transparent 93px 148px,rgba(255,255,255,.06) 149px 152px,transparent 153px 208px,rgba(255,255,255,.06) 209px 212px,transparent 213px)}
+.numbers li,.numbers li:first-child{padding:2rem 1.8rem}
+@media (max-width:640px){.numbers{margin-top:-3.6rem}.numbers li,.numbers li:first-child{padding:1.3rem .8rem}}
+/* servicios con foto */
+.services{background:var(--paper-2);border:0}
+.svc-fotos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.svc-fotos li{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:4/5;color:#fff;background:var(--forest);box-shadow:0 18px 36px -14px rgba(12,46,30,.5)}
+.svc-fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.svc-fotos li::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,28,17,.95) 0,rgba(6,28,17,.8) 24%,rgba(6,28,17,0) 52%)}
+.svc-fotos div{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:1.2rem}
+.svc-fotos b{display:block;font-size:1.25rem;line-height:1.15;letter-spacing:-.01em}
+.svc-fotos span{display:block;margin-top:.35rem;font-size:.95rem;line-height:1.35;color:#DCE8D6}
+@media (hover:hover){.svc-fotos li:hover img{transform:scale(1.07)}}
+@media (max-width:900px){.svc-fotos{grid-template-columns:1fr 1fr;gap:.8rem}}
+@media (max-width:520px){.svc-fotos li::after{background:linear-gradient(to top,rgba(6,28,17,.95) 0,rgba(6,28,17,.84) 38%,rgba(6,28,17,0) 66%)}.svc-fotos li{aspect-ratio:3/4.4;border-radius:18px}.svc-fotos div{padding:.9rem}.svc-fotos b{font-size:1.05rem}.svc-fotos span{font-size:.85rem}}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+ .svc-fotos img{height:114%;animation:sube linear both;animation-timeline:view()}
+ @keyframes sube{from{translate:0 0}to{translate:0 -12%}}
+}}
+/* piezas sin caja: el blanco de la foto se funde con el fondo */
+.prod-title{margin-top:3.4rem;font-size:1.7rem}
+.piezas-grid{gap:2rem 1.4rem}
+.piezas-grid a{position:relative;text-align:center}
+.piezas-grid a::before{content:"";position:absolute;z-index:-1;left:50%;top:0;width:min(88%,290px);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,#fff 0,#F7FAF4 70%);box-shadow:0 0 0 1px rgba(18,64,42,.07)}
+.services{isolation:isolate}
+.piezas-grid img,.piezas-grid img[src*="gozne"]{width:min(88%,290px);margin-inline:auto;aspect-ratio:1;object-fit:contain;background:none;border:0;border-radius:0;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){.piezas-grid a:hover img{transform:translateY(-8px)}}
+.gozne-vid video{box-shadow:0 26px 50px -16px rgba(12,46,30,.6)}
+@media (max-width:760px){.piezas-grid img,.piezas-grid img[src*="gozne"],.piezas-grid a::before{width:100%}.gozne-vid{margin-top:1.2rem}}
+/* aros de la tapa en los fondos */
+.signs{background-image:radial-gradient(circle at 96% 4%,transparent 0 128px,rgba(255,255,255,.045) 129px 134px,transparent 135px 218px,rgba(255,255,255,.045) 219px 224px,transparent 225px 318px,rgba(255,255,255,.045) 319px 324px,transparent 325px)}
+.quote{background-image:radial-gradient(circle at 0 100%,transparent 0 158px,rgba(255,255,255,.045) 159px 164px,transparent 165px 258px,rgba(255,255,255,.045) 259px 264px,transparent 265px 368px,rgba(255,255,255,.045) 369px 374px,transparent 375px)}
+.videos{background-image:radial-gradient(circle at 100% 0,transparent 0 138px,rgba(18,64,42,.05) 139px 144px,transparent 145px 238px,rgba(18,64,42,.05) 239px 244px,transparent 245px 338px,rgba(18,64,42,.05) 339px 344px,transparent 345px)}
+.reels video,.gallery button{box-shadow:0 16px 30px -14px rgba(12,46,30,.55)}
+.reviews blockquote{background:#fff;border-left:0;border-radius:18px;padding:1.4rem 1.5rem;box-shadow:0 14px 30px -14px rgba(12,46,30,.3)}
+.reviews{padding-bottom:2rem}.rev-cta{margin-top:.4rem}
+@media (max-width:820px){.reviews{scroll-padding-inline:1.25rem}}
+/* el formulario se monta sobre las reseñas */
+form{box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
+@media (min-width:861px){#resenas{padding-bottom:9rem}.quote{position:relative}.quote form{margin-top:calc(-1*clamp(4.5rem,9vw,7.5rem) - 4.5rem)}}
 </style>
 <noscript><style>.tapa-btn{display:none}.dentro{visibility:visible}</style></noscript>
 </head>
@@ -402,6 +460,13 @@ a.score{text-decoration:none}
         <div class="redes">
           <a class="btn btn-ghost btn-fb" href="https://www.facebook.com/profile.php?id=61576976540807" target="_blank" rel="noopener" aria-label="Síguenos en Facebook"><svg aria-hidden="true"><use href="#fb"/></svg>Facebook</a>
           <a class="btn btn-ghost btn-fb" href="https://www.tiktok.com/@trashbincleanpr" target="_blank" rel="noopener" aria-label="Síguenos en TikTok"><svg aria-hidden="true"><use href="#tt"/></svg>TikTok</a>
+        </div>
+      </div>
+      <div class="hero-tapa" aria-hidden="true">
+        <div class="ht-fondo"><img src="img/hero_limpio.webp" alt="" width="800" height="800"></div>
+        <div class="ht-giro">
+          <span class="cara"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
+          <span class="cara dorso"><img src="img/tapa_plan.webp" alt="" width="680" height="774"></span>
         </div>
       </div>
     </div>
@@ -454,11 +519,11 @@ a.score{text-decoration:none}
   <section class="services tight" id="servicios">
     <div class="wrap">
       <div class="sec-head"><h2>Lo que hacemos</h2></div>
-      <ul class="svc-grid">
-        <li><b>Limpieza y desinfección</b><span>Eliminamos el 99% de las bacterias y los malos olores</span></li>
-        <li><b>Mantenimiento</b><span>Cambiamos tapas, goznes y liners</span></li>
-        <li><b>Pintura de tapas y bases</b><span>Tu frente se ve como nuevo</span></li>
-        <li><b>Instalación de soterrados</b><span>Si tu casa no tiene, lo instalamos</span></li>
+      <ul class="svc-fotos">
+        <li><img src="img/s_limpieza.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Limpieza y desinfección</b><span>Eliminamos el 99% de las bacterias y los malos olores</span></div></li>
+        <li><img src="img/s_mantenimiento.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Mantenimiento</b><span>Cambiamos tapas, goznes y liners</span></div></li>
+        <li><img src="img/s_pintura.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Pintura de tapas y bases</b><span>Tu frente se ve como nuevo</span></div></li>
+        <li><img src="img/s_instalacion.webp" alt="" width="800" height="1000" loading="lazy"><div><b>Instalación de soterrados</b><span>Si tu casa no tiene, lo instalamos</span></div></li>
       </ul>
       <h3 class="prod-title" id="productos">Piezas disponibles</h3>
       <div class="piezas">
@@ -466,7 +531,7 @@ a.score{text-decoration:none}
           <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20tapas%20disponibles." target="_blank" rel="noopener"><img src="img/p_tapa.webp" alt="" width="640" height="640" loading="lazy"><b>Tapas</b><span>Cambiamos la tuya</span></a></li>
           <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2024%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner24.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 24 galones</b><span>Con sogas para sacarlo</span></a></li>
           <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20liners%20de%2032%20galones%20disponibles." target="_blank" rel="noopener"><img src="img/p_liner32.webp" alt="" width="640" height="640" loading="lazy"><b>Liner de 32 galones</b><span>Con sogas para sacarlo</span></a></li>
-          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/gozne_nuevo.webp" alt="" width="640" height="640" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a></li>
+          <li><a href="https://wa.me/19392330118?text=Hola%2C%20quiero%20saber%20si%20tienen%20goznes%20disponibles." target="_blank" rel="noopener"><img src="img/p_goznes.webp" alt="" width="640" height="640" loading="lazy"><b>Goznes</b><span>Acero inoxidable</span></a></li>
         </ul>
         <figure class="gozne-vid">
           <video controls playsinline preload="none" poster="img/poster_gozne.jpg" width="720" height="1280" aria-label="Video: Jesuel explica cómo arreglamos una tapa con el gozne roto"><source src="video/gozne.mp4" type="video/mp4"></video>
@@ -659,6 +724,17 @@ if(hv && 'IntersectionObserver' in window){
 }
 
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 0. la tapa de la portada se levanta al bajar
+(function(){
+  const t=document.querySelector('.hero-tapa'); if(!t) return;
+  const pinta=p=>{ t.style.setProperty('--ang',(p*102).toFixed(2)+'deg'); t.style.setProperty('--luz',p.toFixed(3)); };
+  if(RM){ pinta(1); return; }
+  let act=0, raf=0;
+  const meta=()=>Math.min(1,Math.max(0,(scrollY-10)/(innerWidth<=760?230:innerHeight*.26)));
+  const paso=()=>{ const d=meta()-act; if(Math.abs(d)<.002){ act=meta(); pinta(act); raf=0; return; } act+=d*.14; pinta(act); raf=requestAnimationFrame(paso); };
+  const go=()=>{ if(!raf) raf=requestAnimationFrame(paso); };
+  addEventListener('scroll',go,{passive:true}); addEventListener('resize',go); go();
+})();
 // 1. cleaning on scroll for before/after
 (function(){
   const grid=document.querySelector('.ba-grid'); if(!grid||RM) return;
